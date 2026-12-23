@@ -10,7 +10,14 @@ body{background:#000;color:var(--text)}.app-shell{display:block;min-height:100vh
 
 body,.main,.brain-stage{background:#000}
 .brain-title{top:18px!important;bottom:auto!important;transform:none!important}
-html{background:#000}.sidebar,.topbar,.view:not(#view-talk),.jarvis-orb,.menu-toggle{filter:grayscale(1)}
+html{background:#000}.sidebar,.topbar,.view:not(#view-talk):not(#view-overview),.jarvis-orb,.menu-toggle{filter:grayscale(1)}
 :root{--bg:#000;--panel:#0a0a0a;--panel2:#111;--line:#262626;--text:#fff;--muted:#a3a3a3;--blue:#444;--blue2:#fff}
 body,.main,.brain-stage,.sidebar,.topbar{background:#000!important}
 .talk-stage{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;min-height:78vh;justify-content:center}#orb-canvas{width:min(82vw,62vh,600px);aspect-ratio:1;cursor:pointer}#talk-state{color:#7ea6ff;letter-spacing:.08em}#talk-reply{max-width:620px;max-height:5em;overflow:auto;padding:0 16px}#talk-form{width:min(92%,520px)}#talk-input{width:100%;background:#000;color:#fff;border:1px solid #1d3f9c;border-radius:24px;padding:12px 18px}body.talking .jarvis-orb{display:none}
+body.talking .topbar>*:not(.menu-toggle){visibility:hidden}
+body.talking .main,body.talking{background:#000!important}
+#orb-canvas{width:min(92vw,70vh,700px)}
+#talk-state{opacity:.55;font-size:13px}
+#talk-input{opacity:.45}#talk-input:focus{opacity:1}
+#view-overview>:not(.brain-stage){display:none!important}
+.brain-stage{border:0!important;box-shadow:none!important}
