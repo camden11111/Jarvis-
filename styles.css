@@ -21,3 +21,18 @@ body.talking .main,body.talking{background:#000!important}
 #talk-input{opacity:.45}#talk-input:focus{opacity:1}
 #view-overview>:not(.brain-stage){display:none!important}
 .brain-stage{border:0!important;box-shadow:none!important}
+/* pure black and white controls */
+.primary-btn,.primary-btn:hover,#quick-add{background:#fff!important;color:#000!important;border:1px solid #fff!important;box-shadow:none!important}
+.primary-btn *,#quick-add *{color:#000!important}
+button:not(.primary-btn):not(#quick-add):not(.jarvis-orb):not([data-close]),select,input:not([type=range]),textarea{background:#000!important;color:#fff!important;border-color:#fff!important}
+.nav-item{border:0!important}.nav-item.active{background:#fff!important;color:#000!important}.nav-item.active *{color:#000!important}
+.jarvis-orb,.jarvis-orb *{background:#000!important;box-shadow:none!important;border-color:#fff!important;color:#fff!important}
+.jarvis-orb{border:2px solid #fff!important;border-radius:50%}
+.panel,.stat-card{background:#000!important;border-color:#fff!important}
+input[type=range]{accent-color:#fff}
+:root{--muted:#fff}
+p,small,.muted,.eyebrow,.side-label,.field-label{color:#fff!important}
+#view-settings label:has(input[type=file]),.upload-zone,.dropzone{background:#000!important;border-color:#fff!important}
+#view-settings label *{color:#fff!important}
+.brain-stage::before,.brain-stage::after,body.talking::before,body::before,body::after{display:none!important}
+.main,.view,.brain-stage,#view-overview{background:#000!important}
